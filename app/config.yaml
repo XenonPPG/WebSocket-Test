@@ -1,0 +1,4 @@
+timeout: 3000
+field:
+  size_x: 20
+  size_y: 20
